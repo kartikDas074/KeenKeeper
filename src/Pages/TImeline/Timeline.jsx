@@ -6,7 +6,7 @@ import RecentAction from './RecentAction';
 
 const Timeline = () => {
     let {recentAct,setRecentAct}=useContext(RecentActivites);
-    console.log(recentAct);
+    
     return (
         <div className='w-full bg-[#F8FAFC]'>
             <div className='w-full flex flex-col gap-[16px] max-w-[90vw] md:max-w-[95vw] mx-auto gap-[16px] py-[50px] md:py-[60px] '>
